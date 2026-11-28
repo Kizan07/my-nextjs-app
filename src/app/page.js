@@ -34,7 +34,7 @@ export default function ProfilePage() {
               Dermont Pescones
             </h1>
             <p className="text-teal-400 font-medium mt-1">
-              BSIT 2ND YEAR • Holy Cross of Davao College
+            BSIT 2ND YEAR • Holy Cross of Davao College (Updated v2)
             </p>
           </div>
           <p className="text-lg text-slate-400">
